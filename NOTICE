@@ -1,0 +1,33 @@
+oxvim
+Copyright (C) 2026 drew-council
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+See the GNU General Public License in LICENSE-GPL for more details.
+
+Provenance
+==========
+
+oxvim is a port of the Vim emulation in the Zed editor.
+Code ported or vendored from Zed keeps its original license and copyright.
+
+Source: https://github.com/zed-industries/zed
+Copyright 2022 - 2025 Zed Industries, Inc.
+Upstream base commit: c403bc6af644cd0ab60c90045ac6dc3436218809 (2026-10-14)
+Ported from: github.com/drew-council/zed at fef8f61aa8,
+which adds one change to crates/vim on top of that base (e1b2c884d8).
+
+Zed crates this project draws on, with their licenses:
+
+- crates/vim, crates/editor, crates/text, crates/rope, crates/clock,
+  crates/language, crates/search: GPL-3.0-or-later
+- crates/sum_tree, crates/util: Apache-2.0
+
+Each vendored crate carries its own license file.
+No Zed code has been imported yet; this list is updated as code lands.
