@@ -1,0 +1,9 @@
+[dependencies]
+
+[package]
+description = "An embeddable, UI-agnostic Vim editing engine."
+edition.workspace = true
+license.workspace = true
+name = "oxvim"
+repository.workspace = true
+version.workspace = true
